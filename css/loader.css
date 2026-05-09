@@ -1,0 +1,205 @@
+/* Monogrid-style Loading Animation CSS with Blue Screen and Block Reveal */
+
+body {
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+/* Hide page content initially */
+body:not(.content-ready):not(.loaded)
+  > *:not(.loading-overlay):not(.blue-overlay) {
+  opacity: 0;
+}
+
+/* Make content visible behind the blue overlay */
+body.content-ready > *:not(.loading-overlay):not(.blue-overlay) {
+  opacity: 1;
+}
+
+/* Loading overlay (dots and text) */
+.loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 998;
+  transition: opacity 0.5s ease;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(20, 1fr);
+  gap: 15px;
+  width: 80%;
+  max-width: 800px;
+}
+
+.grid-dot {
+  width: 6px;
+  height: 6px;
+  background-color: #fff;
+  border-radius: 50%;
+  opacity: 0.2;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  transform: scale(0.7);
+}
+
+.loading-text {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 5px;
+  color: #fff;
+  margin-top: 40px;
+  margin-bottom: 10px;
+}
+
+.progress-text {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+  color: #fff;
+  opacity: 0.7;
+}
+
+/* Blue overlay for reveal effect */
+.blue-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent; /* No background color on the container */
+  z-index: 997;
+  pointer-events: none; /* Allow clicks to pass through */
+}
+
+/* Grid cells for the reveal effect */
+.grid-cell {
+  position: absolute;
+  background-color: #1778fb; /* Monogrid blue color */
+  opacity: 1;
+  transition: opacity 0.5s ease;
+}
+
+.loader-container {
+  z-index: 999;
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-color: #1778fb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.header {
+  z-index: 100;
+}
+
+.loader {
+  height: 40px;
+  aspect-ratio: 1.5;
+  --c: no-repeat linear-gradient(#fff 0 0);
+  background: var(--c), var(--c), var(--c), var(--c);
+  background-size: 33.4% 50%;
+  animation: l6 2s infinite linear, fadeIn 0.3s ease-in forwards;
+}
+
+.loader-logo-container {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 1s ease-in forwards;
+  animation-delay: 0.1s;
+}
+
+.loader-logo-container img {
+  width: 20em;
+}
+
+.fade-out {
+  opacity: 0 !important;
+  transition: opacity 0.5s ease;
+}
+
+@keyframes l6 {
+  0% {
+    background-position: 0 0, 50% 0, 0 100%, 50% 100%;
+  }
+
+  12.5% {
+    background-position: 0 0, 100% 0, 0 100%, 50% 100%;
+  }
+
+  25% {
+    background-position: 0 0, 100% 0, 0 100%, 50% 0;
+  }
+
+  37.5% {
+    background-position: 0 0, 100% 0, 50% 100%, 50% 0;
+  }
+
+  50% {
+    background-position: 0 100%, 100% 0, 50% 100%, 50% 0;
+  }
+
+  62.5% {
+    background-position: 0 100%, 100% 0, 50% 100%, 0 0;
+  }
+
+  75% {
+    background-position: 0 100%, 100% 100%, 50% 100%, 0 0;
+  }
+
+  87.5% {
+    background-position: 0 100%, 100% 100%, 50% 0, 0 0;
+  }
+
+  100% {
+    background-position: 0 100%, 50% 100%, 50% 0, 0 0;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .grid-container {
+    grid-template-columns: repeat(15, 1fr);
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .grid-container {
+    grid-template-columns: repeat(10, 1fr);
+    gap: 8px;
+  }
+}

@@ -1,0 +1,136 @@
+Here’s the generated documentation for the provided footer section:
+
+### **HTML Structure of the Footer**
+
+The footer consists of several sections that provide key information about the institution. These sections include links to careers, news, social media, and more. It also includes contact information and legal links. Below is the breakdown of the structure:
+
+---
+
+### **1. Footer Section (`<section class="footer-section fade-text">`)**
+The main container of the footer content. It has a `fade-text` class that might apply a fade effect to the content.
+
+- **Class**: `footer-section`
+- **Class**: `fade-text`
+
+---
+
+### **2. Footer Element (`<footer class="footer">`)**
+This wraps all the content of the footer.
+
+- **Class**: `footer`
+
+---
+
+### **3. Footer Logo (`<div class="footer-logo">`)**
+This section displays the logo of the institution.
+
+- **Class**: `footer-logo`
+- **Image**: The image for the logo is located at `assets/icons/logowhite.png`, with an alt text: `"Hamdan Bin Mohammed Smart University Logo white"`
+
+---
+
+### **4. Footer Top Section (`<div class="footer-top">`)**
+This part contains multiple columns of links categorized under various headings like careers, news, useful links, etc.
+
+- **Class**: `footer-top`
+
+---
+
+### **5. Footer Links (`<div class="footer-links">`)**
+The container for all link columns.
+
+- **Class**: `footer-links`
+
+---
+
+### **6. Links Column (`<div class="links-column">`)**
+Each column contains a heading and a list of links. This structure repeats for different categories.
+
+#### **CAREERS Column:**
+- **Heading**: `CAREERS`
+- **Links**: 
+  - "Working at HBMSU" (`<a href="#">`)
+  - "Job Openings" (`<a href="#">`)
+
+#### **NEWS Column:**
+- **Heading**: `NEWS`
+- **Links**: 
+  - "News" (`<a href="#">`)
+  - "Media" (`<a href="#">`)
+  - "Events" (`<a href="#">`)
+
+#### **USEFUL LINKS Column:**
+- **Heading**: `USEFUL LINKS`
+- **Links**: 
+  - "Alumni" (`<a href="#">`)
+  - "Staff Portal" (`<a href="#">`)
+  - "Virtual Executive Club" (`<a href="#">`)
+
+#### **SOCIAL MEDIA Column:**
+- **Heading**: `SOCIAL MEDIA`
+- **Social Media Links**:
+  - LinkedIn (`<img src="assets/icons/socialMediaIcons/linkedIn.png">`)
+  - Facebook (`<img src="assets/icons/socialMediaIcons/fb.png">`)
+  - X (formerly Twitter) (`<img src="assets/icons/socialMediaIcons/x.png">`)
+  - YouTube (`<img src="assets/icons/socialMediaIcons/youtube.png">`)
+
+#### **SIGN UP FOR NEWSLETTER Column:**
+- **Heading**: `SIGN UP FOR NEWSLETTER`
+- **Email Input**: Placeholder for entering an email address.
+- **Arrow Icon**: A right arrow icon (`<img src="assets/icons/right-arrow.svg">`) used to represent submission.
+
+---
+
+### **7. Footer Middle Section (`<div class="footer-middle">`)**
+Contains the contact information of the institution.
+
+- **Class**: `footer-middle`
+
+#### **Contact Info:**
+- **Contact Left**: 
+  - "Dubai Academic City,"
+  - "P.O.Box 71400, Dubai, UAE"
+  
+- **Contact Right**: 
+  - Phone: "800 333 000 (Toll Free UAE)"
+  - Email: "learn@hbmsu.ac.ae"
+
+---
+
+### **8. Footer Bottom Section (`<div class="footer-bottom">`)**
+Contains legal links such as Sitemap, Terms & Conditions, and Privacy Policy.
+
+- **Class**: `footer-bottom`
+
+#### **Legal Links**:
+- "SITEMAP" (`<a href="#">`)
+- "TERMS & CONDITIONS" (`<a href="#">`)
+- "PRIVACY POLICY" (`<a href="#">`)
+
+---
+
+### **Classes and IDs Summary:**
+- **`.footer-section`**: The outer container for the footer.
+- **`.footer`**: The main footer container.
+- **`.footer-logo`**: Contains the logo.
+- **`.footer-top`**: Wrapper for the links section.
+- **`.footer-links`**: Container for all the links.
+- **`.links-column`**: Individual columns for each category of links.
+- **`.footer-middle`**: Contains the contact information.
+- **`.footer-bottom`**: Contains the legal links.
+
+---
+
+### **Possible CSS Effects:**
+- **`fade-text`**: Likely a class that adds a fade effect to the text (could be a CSS animation or transition).
+- **Social Media Icons**: Small icons for social media, each represented by an image tag.
+- **Arrow Icon**: Used in the newsletter sign-up section.
+
+---
+
+### **Notes:**
+- The links (`#`) in the anchor tags are placeholders, and will need to be replaced with actual URLs.
+- The `alt` attribute in the images should be meaningful for accessibility (screen readers), which is done properly in this code.
+- The form element for the newsletter is not fully specified (there's no input or button), just the visual structure for entering an email.
+
+This structure helps in providing a well-organized footer with important links, contact information, and legal notices for users.

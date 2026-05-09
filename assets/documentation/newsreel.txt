@@ -1,0 +1,33 @@
+
+## Overview
+The Credits Carousel Section displays important information and accolades related to the institution. It serves to highlight achievements and partnerships, enhancing the credibility of the institution.
+
+## Structure
+- **Container**: The section is defined with a class of `fade-text` for visual effects.
+- **Carousel Items**: Each credit is wrapped in a `c-carousel-item` class, allowing for horizontal scrolling.
+
+## Features
+- **Auto-Scrolling**: The carousel can automatically scroll through the credits, drawing attention to each item.
+- **Responsive Design**: The layout adapts to different screen sizes, ensuring visibility on all devices.
+
+## Usage
+To implement the credits carousel, use the following structure:
+
+```
+<section class="fade-text">
+  <div id="credits-carousel-container">
+    <div class="carousel-mainContainer">
+      <div class="carousel-wrapper">
+        <div class="c-carousel-item">
+          <p class="carousel-item-text">First ever smart learning institution in MENA</p>
+        </div>
+        <!-- More items -->
+      </div>
+    </div>
+  </div>
+  </section>
+```
+
+
+## JavaScript Functionality
+The credits carousel requires JavaScript to manage the scrolling behavior. Ensure to call the `initCarousel()` function to initialize the carousel on page load.

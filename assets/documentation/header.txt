@@ -1,0 +1,117 @@
+Here’s the generated documentation for the provided header section:
+
+### **HTML Structure of the Header**
+
+The header section contains multiple components, including a language dropdown, icon buttons, and an "Apply Now" button. Below is the breakdown of the structure:
+
+---
+
+### **1. Header Element (`<header class="header">`)**
+This is the main container for all header content.
+
+- **Class**: `header`
+
+---
+
+### **2. Left Section (`<div class="left-section">`)**
+This section contains the language selection dropdown.
+
+- **Class**: `left-section`
+
+#### **Language Dropdown (`<div id="language-dropdown" class="dropdown">`)**
+A dropdown that allows users to choose a language.
+
+- **ID**: `language-dropdown`
+- **Class**: `dropdown`
+
+##### **Selected Option (`<div class="selected-option">`)**
+This shows the current selected language with the flag.
+
+- **Class**: `selected-option`
+- **Language**: English
+- **Flag**: `https://flagcdn.com/w40/gb.png` (Image source for the British flag)
+- **Hidden Input**: `<input type="hidden" id="selected-language" value="en" />` (Stores the selected language value)
+
+##### **Dropdown Content (`<div class="dropdown-content">`)**
+The content of the dropdown that contains options for languages.
+
+- **Class**: `dropdown-content`
+
+###### **Language Options:**
+- **English Option**:
+  - **Value**: `en`
+  - **Label**: "English"
+  - **Flag**: `https://flagcdn.com/w40/gb.png`
+  
+- **Arabic Option**:
+  - **Value**: `ar`
+  - **Label**: "العربي"
+  - **Flag**: `https://flagcdn.com/w40/ae.png`
+
+---
+
+### **3. Right Section (`<div class="right-section">`)**
+This section contains multiple buttons for different actions like searching, contacting, logging in, and applying.
+
+- **Class**: `right-section`
+
+#### **Search Button (`<div id="search-bar">`)**
+A button that represents the search functionality.
+
+- **ID**: `search-bar`
+- **Class**: `icon-button`
+- **Icon**: `assets/icons/search.png` (Image source for the search icon)
+- **Label**: "Search"
+
+#### **Contact Button (`<div id="contact">`)**
+A button for contacting the institution.
+
+- **ID**: `contact`
+- **Class**: `icon-button`
+- **Icon**: `assets/icons/Contact.png` (Image source for the contact icon)
+- **Label**: "Get in Touch"
+
+#### **Learner Login Button (`<div id="learner">`)**
+A button for learners to log in.
+
+- **ID**: `learner`
+- **Class**: `icon-button`
+- **Icon**: `assets/icons/graduation.png` (Image source for the graduation cap icon)
+- **Label**: "Learner Login"
+
+#### **Apply Now Button (`<div id="apply-now">`)**
+A button for applying to the institution.
+
+- **ID**: `apply-now`
+- **Class**: `apply-now-btn`
+- **Label**: "Apply Now"
+- **Data Attribute**: `data-locale-id="apply-button"` (Possibly used for localization)
+
+---
+
+### **Classes and IDs Summary:**
+
+- **`.header`**: The main header container.
+- **`.left-section`**: Container for language selection.
+- **`.dropdown`**: A dropdown for language selection.
+- **`.selected-option`**: Displays the current language and its flag.
+- **`.dropdown-content`**: Contains language options.
+- **`.right-section`**: Container for all the action buttons (search, contact, login, etc.).
+- **`.icon-button`**: A general class for buttons with icons.
+- **`.apply-now-btn`**: The class for the "Apply Now" button.
+
+---
+
+### **Notes:**
+- **Language Dropdown**: Allows users to select between English and Arabic, with flags corresponding to each language. The selected language is stored in a hidden input field with the ID `selected-language`.
+- **Icon Buttons**: Each button in the right section contains a label (e.g., "Search," "Get in Touch," "Learner Login") and an associated icon. These buttons can be used for various actions like searching or contacting the institution.
+- **Apply Now Button**: A prominent button labeled "Apply Now" which likely leads users to the application form. It includes a data attribute for localization purposes.
+
+---
+
+### **CSS & JavaScript Considerations:**
+- The dropdown will likely have CSS for showing and hiding content.
+- The `apply-now-btn` and other buttons might have click handlers tied to specific actions (e.g., opening forms, executing search, etc.).
+- Icons are added using `img` tags, which should be styled appropriately for consistent sizing and alignment within the buttons.
+
+This structure provides a user-friendly navigation bar with functionality for switching languages, searching, contacting the institution, and applying.

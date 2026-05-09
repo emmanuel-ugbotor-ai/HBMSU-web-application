@@ -1,0 +1,41 @@
+# Search Filters Section Documentation
+
+## Overview
+The Search Filters Section allows users to refine their search results based on specific criteria. It enhances the usability of the application by providing targeted filtering options.
+
+## Structure
+- **Container**: The section is wrapped in a `search-filters` class.
+- **Dropdowns**: Each filter criterion is represented by a dropdown, allowing users to select their preferences.
+
+## Features
+- **Multiple Filters**: Users can filter results based on degree level, area of study, and program type.
+- **Responsive Design**: The layout adjusts based on screen size, ensuring accessibility on all devices.
+
+## Usage
+To implement the search filters, use the following structure:
+
+```
+  <div class="search-filters">
+    <div id="degree-level-dropdown" class="dropdown">
+      <div class="selected-option">
+        <span>Degree Level</span>
+      </div>
+      <div class="dropdown-content">
+        <div data-value="bachelor">
+          <span>Bachelor</span>
+        </div>
+        <div data-value="master">
+          <span>Master</span>
+        </div>
+        <div data-value="phd">
+          <span>PhD</span>
+        </div>
+      </div>
+    </div>
+    <!-- More dropdowns for area of study and program -->
+  </div>
+```
+
+
+## JavaScript Functionality
+The search filters require JavaScript to manage the dropdown behavior and filter results based on user selections. Ensure to initialize the dropdowns using the `initDropdown()` function.

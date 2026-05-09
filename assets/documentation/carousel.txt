@@ -1,0 +1,47 @@
+# Documentation for `carousel-mainContainer`
+
+## Overview
+The `carousel-mainContainer` class is used to create a horizontally scrollable carousel that allows users to navigate through a series of items, such as images or text. This component is designed to enhance user experience by providing an interactive way to display content.
+
+## Structure
+- **Container**: The `carousel-mainContainer` serves as the main wrapper for the carousel items. It is designed to be flexible and responsive, adapting to various screen sizes.
+- **Carousel Items**: Each item within the carousel is wrapped in a `c-carousel-item` class, which allows for individual styling and behavior.
+
+## Features
+- **Dragging Functionality**: The carousel supports dragging, enabling users to click and drag to scroll through items. This is implemented through the `enableCarouselDragging` function, which manages mouse and touch events for a smooth dragging experience.
+- **Responsive Design**: The layout of the carousel adapts to different screen sizes, ensuring that items are displayed appropriately on all devices.
+- **Customizable Item Width**: The width of each carousel item can be adjusted based on the number of items to display, allowing for a tailored user interface.
+
+## Usage
+To implement the `carousel-mainContainer`, use the following structure:
+
+```
+  <div class="carousel-mainContainer">
+    <div class="carousel-wrapper">
+      <div class="c-carousel-item">
+        <div class="carousel-item-content">
+          <img src="path/to/image.jpg" alt="Description of image" />
+          <p class="carousel-item-text">Description of the item</p>
+        </div>
+      </div>
+      <!-- More items -->
+    </div>
+  </div>
+```
+
+
+## JavaScript Functionality
+The `carousel-mainContainer` requires JavaScript to enable dragging functionality. Ensure to call the `enableCarouselDragging(carousel)` function to initialize dragging on the carousel. This function should be invoked for each instance of `carousel-mainContainer` in your initialization code.
+
+### Example Initialization
+
+```
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".carousel-mainContainer").forEach((carousel) => {
+    enableCarouselDragging(carousel);
+  });
+});
+```
+
+## Conclusion
+The `carousel-mainContainer` is a versatile component that enhances the interactivity of your web application. By implementing dragging functionality and ensuring responsive design, it provides a user-friendly way to navigate through content.

@@ -1,0 +1,9 @@
+.hbmsu-partner-menu-option {
+  background: #fff;
+  color: #4e4e4e;
+}
+.hbmsu-partner-menu-option-active,
+.hbmsu-partner-menu-option:hover {
+  background: #0046a4;
+  color: #fff;
+}

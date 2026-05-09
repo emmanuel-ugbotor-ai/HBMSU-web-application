@@ -1,0 +1,36 @@
+## Overview
+The Dropdown component provides a user-friendly way to select options from a list. It enhances navigation and selection processes within the application.
+
+## Structure
+- **Container**: The dropdown is defined with the class `dropdown`.
+- **Selected Option**: Displays the currently selected option.
+- **Dropdown Content**: Contains the list of options, each with a `data-value` attribute for identification.
+
+## Features
+- **Dynamic Selection**: Users can click to open the dropdown and select an option, which updates the displayed value.
+- **Accessibility**: The dropdown can be closed by clicking outside of it, ensuring a clean user interface.
+
+## Usage
+To implement the dropdown, follow this structure:
+
+```
+  <div class="dropdown">
+    <div class="selected-option">
+      <span>Select an option</span>
+      <img src="assets/icons/chevron.svg" alt="Dropdown Icon" />
+    </div>
+    <div class="dropdown-content">
+      <div data-value="option1">
+        <span>Option 1</span>
+      </div>
+      <div data-value="option2">
+        <span>Option 2</span>
+      </div>
+      <!-- More options -->
+    </div>
+  </div>
+```
+
+
+## JavaScript Functionality
+The dropdown requires JavaScript to handle opening, closing, and option selection. Use the `initDropdown()` function to initialize the dropdown behavior.

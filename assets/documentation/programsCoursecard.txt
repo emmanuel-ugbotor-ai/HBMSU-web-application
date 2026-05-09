@@ -1,0 +1,142 @@
+Here’s the generated documentation for the provided code for the **course navigation** and **course cards**:
+
+---
+
+### **1. Program Navigation (`<div class="programs-nav">`)**
+
+This section contains navigation links to filter and display different types of programs.
+
+- **Class**: `programs-nav`
+
+#### **Navigation Links (`<a>` tags)**
+Each link in this section corresponds to a different type of program and has a data attribute (`data-filter-key`) used for filtering content (course cards) on the page.
+
+- **First Link**: 
+  - **Class**: `active` (Indicates the default active link)
+  - **Text**: "All Programs"
+  - **Data Attribute**: `data-filter-key="all programs"`
+  
+- **Second Link**:
+  - **Text**: "Professional Courses"
+  - **Data Attribute**: `data-filter-key="professional courses"`
+
+- **Third Link**:
+  - **Text**: "Undergraduate"
+  - **Data Attribute**: `data-filter-key="undergraduate"`
+
+- **Fourth Link**:
+  - **Text**: "Graduate Studies"
+  - **Data Attribute**: `data-filter-key="graduate studies"`
+
+- **Fifth Link**:
+  - **Text**: "PhD"
+  - **Data Attribute**: `data-filter-key="phd"`
+
+#### **Note**:
+Each `a` tag has a `data-filter-key` that helps filter course cards based on the program type. The JavaScript code will compare the `data-filter-key` of each `a` tag with the `data-category` attribute of course cards to filter and display the appropriate courses. 
+
+---
+
+### **2. Course Container (`<div id="course-container" class="container fade-text">`)**
+
+This section contains the course cards that correspond to the program types listed in the navigation links above. Each course card has a category defined by the `data-category` attribute.
+
+- **ID**: `course-container`
+- **Class**: `container fade-text`
+
+---
+
+### **3. Course Card Structure**
+
+Each course card is a container displaying details about a specific course, including the title, description, and additional details such as price, duration, study type, and language options.
+
+#### **General Course Card Structure (`<div class="course-card">`)**
+
+- **Class**: `course-card`
+- **Data Attribute**: `data-category="<program-type>"` (This corresponds to the category for filtering, e.g., `data-category="professional courses"`)
+  
+Each course card contains:
+1. **Course Tag (`<div class="course-tag">`)**
+   - **Class**: A program-specific class, e.g., `prof-bgColor`, `phd-bgColor`, `graduation-bgColor`, `ug-bgColor`
+   - **Text**: Displays the category of the course (e.g., "Professional Course," "PhD," "Graduate Studies," "Undergraduate")
+  
+2. **Course Title (`<h3>`)** 
+   - **Text**: The title of the course (e.g., "Course Title 1")
+
+3. **Course Description (`<p>`)**
+   - **Text**: A brief description of the course (e.g., "Lorem ipsum dolor sit amet...")
+
+4. **Course Details (`<div class="course-details">`)**
+   - This section includes various details about the course.
+   
+   Each detail item is contained in a `div` with the class `detail-item`:
+   - **Icon**: `<img src="assets/icons/courseIcons/[icon-name].png">`
+   - **Description**: A text description of the corresponding item (e.g., price, duration, language, etc.)
+
+##### **Course Details Items:**
+- **Price (`<div class="detail-item">`)**
+  - **Icon**: `creditCard.png`
+  - **Text**: e.g., "AED 240"
+
+- **Duration (`<div class="detail-item">`)**
+  - **Icon**: `duration.png`
+  - **Text**: e.g., "2-4 weeks"
+
+- **Study Type (`<div class="detail-item">`)**
+  - **Icon**: `calander.png`
+  - **Text**: e.g., "Self Study"
+
+- **Language (`<div class="detail-item">`)**
+  - **Icon**: `language.png`
+  - **Text**: e.g., "English, Arabic"
+
+5. **More Button (`<button class="course-more-button">`)**
+   - **Text**: "More"
+   - **Icon**: A right-arrow icon (`right-arrow.svg`)
+   - **Functionality**: Likely opens a detailed view or additional course information when clicked.
+
+---
+
+### **4. Specific Course Cards Breakdown:**
+
+- **First Course Card (Professional Course)**:
+  - **`data-category`**: `professional courses`
+  - **Course Tag**: `Professional Course` (with class `prof-bgColor`)
+  - **Details**: Includes a title, description, and the details for price, duration, study type, and language.
+  
+- **Second Course Card (PhD)**:
+  - **`data-category`**: `phd`
+  - **Course Tag**: `PhD` (with class `phd-bgColor`)
+  - **Details**: Similar structure with title, description, and other details like price, duration, etc.
+  
+- **Third Course Card (Graduate Studies)**:
+  - **`data-category`**: `graduate studies`
+  - **Course Tag**: `Graduate Studies` (with class `graduation-bgColor`)
+  - **Details**: Structured similarly with price, duration, study type, language, and a "More" button.
+
+- **Fourth Course Card (Undergraduate)**:
+  - **`data-category`**: `undergraduate`
+  - **Course Tag**: `Undergraduate` (with class `ug-bgColor`)
+  - **Details**: As with the others, includes all the same details about the course.
+
+---
+
+### **Classes and Attributes Summary:**
+
+- **`.programs-nav`**: Container for the program navigation links.
+- **`.course-card`**: Container for each individual course with a `data-category` to filter by program type.
+- **`.course-tag`**: Displays the category of the course (with program-specific background colors).
+- **`.course-details`**: Contains detailed information about the course (price, duration, study type, language).
+- **`.detail-item`**: Each individual detail item (price, duration, etc.).
+- **`.course-more-button`**: Button for displaying more information about the course.
+
+---
+
+### **CSS & JavaScript Considerations:**
+
+- **CSS**: Classes such as `.prof-bgColor`, `.phd-bgColor`, `.graduation-bgColor`, `.ug-bgColor` define the background colors for different course categories.
+- **JavaScript**: The filtering functionality depends on comparing the `data-filter-key` of each navigation link with the `data-category` of each course card. JavaScript would handle the logic for showing or hiding course cards based on the selected filter.
+
+---
+
+This structure helps users filter and view courses based on categories like "Professional Courses," "Undergraduate," "Graduate Studies," and "PhD." Each course card is structured with essential details and a button for further interaction.

@@ -1,0 +1,727 @@
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Poppins-Regular.ttf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Poppins-Medium.ttf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Poppins-SemiBold.ttf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../assets/fonts/Poppins-Bold.ttf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+body {
+  background: #f9f9f9;
+  background: radial-gradient(
+      205.5% 45.8% at 100% 0%,
+      rgba(23, 120, 251, 0.1) 0%,
+      rgba(20, 198, 164, 0.1) 51.5%,
+      rgba(255, 255, 255, 0.1) 100%
+    ),
+    #fff;
+  font-family: "Poppins", sans-serif;
+  margin: 0 auto;
+  max-width: 125rem;
+}
+
+.hbmsu-body-bg {
+  background: none;
+}
+
+.hbmsu-content-wrapper {
+  margin: 0 auto;
+  max-width: 90rem;
+}
+
+.hbmsu-fs-14 {
+  font-size: 0.875rem;
+}
+
+.hbmsu-fs-12 {
+  font-size: 0.75rem;
+}
+
+.hbmsu-fs-16 {
+  font-size: 20px;
+  color: black !important;
+}
+.hbmsu-fs-18 {
+  font-size: 1.125rem;
+}
+
+.hbmsu-fs-20 {
+  font-size: 1.25rem;
+}
+.hbmsu-fs-22 {
+  font-size: 1.375rem;
+}
+
+.hbmsu-fs-32 {
+  font-size: 2rem;
+}
+
+.hbmsu-fs-36 {
+  font-size: 2.25rem;
+}
+
+.hbmsu-fs-40 {
+  font-size: 2.5rem;
+}
+
+.hbmsu-fs-48 {
+  font-size: 3rem;
+}
+
+.hbmsu-fs-64 {
+  font-size: 4rem;
+}
+
+.hbmsu-fw-500 {
+  font-weight: 500;
+}
+
+.hbmsu-fw-600 {
+  font-weight: 600;
+}
+
+.hbmsu-h-3 {
+  height: 3rem;
+}
+
+.hbmsu-h-7 {
+  height: 7.5rem;
+}
+
+.hbmsu-h-13 {
+  height: 13rem;
+}
+
+.hbmsu-h-24 {
+  height: 1.5rem;
+}
+.hbmsu-h-16 {
+  height: 1rem;
+}
+
+.hbmsu-h-40 {
+  height: 2.5rem;
+}
+
+.hbmsu-h-48 {
+  height: 3rem;
+}
+
+.hbmsu-mh-92 {
+  min-height: 5.75rem;
+}
+.hbmsu--program-detail-items {
+  height: 64px;
+}
+
+.hbmsu-h-160 {
+  height: 10rem;
+}
+
+.hbmsu-h-185 {
+  height: 11.6rem;
+}
+
+.hbmsu-mh-185 {
+  min-height: 11.6rem;
+}
+
+.hbmsu-mh-48 {
+  min-height: 3rem;
+}
+
+.hbmsu-h-440 {
+  height: 27.5rem;
+}
+
+.hbmsu-mh-440 {
+  min-height: 27.5rem;
+}
+.hbmsu-h-480 {
+  height: 30rem;
+}
+
+.hbmsu-h-260 {
+  height: 16.25rem;
+}
+
+.hbmsu-h-330 {
+  height: 20.625rem;
+}
+
+.hbmsu-h-21 {
+  height: 1.3125rem !important;
+}
+.hbmsu-w-20 {
+  width: 1.25rem !important;
+}
+
+.hbmsu-h-650 {
+  height: 40.625rem;
+}
+
+.hbmsu-h-500 {
+  height: 31.25rem !important;
+}
+
+.hbmsu-mh-500 {
+  min-height: 31.25rem;
+}
+
+.hbmsu-h-120 {
+  height: 7.5rem;
+}
+
+.hbmsu-m-24 {
+  margin: 1.5rem;
+}
+
+.hbmsu-mt-16 {
+  margin-top: 1rem;
+}
+
+.hbmsu-mb-40 {
+  margin-bottom: 2.5rem;
+}
+
+.hbmsu-mt-40 {
+  margin-top: 2.5rem;
+}
+
+.hbmsu-ml-43 {
+  margin-left: 2.7rem;
+}
+
+.hbmsu-mtb-24 {
+  margin: 1.5rem 0rem;
+}
+
+.hbmsu-py-12 {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.hbmsu-pb-40 {
+  padding-bottom: 2.5rem;
+}
+
+.hbmsu-p-32 {
+  padding: 2rem;
+}
+
+.hbmsu-p-40 {
+  padding: 2.5rem;
+}
+
+.hbmsu-px-40 {
+  padding: 0rem 2.5rem;
+}
+.hbmsu-pl-150 {
+  padding-left: 9.375rem;
+}
+
+.hbmsu-w-24 {
+  width: 1.5rem !important;
+}
+.hbmsu-w-16 {
+  width: 1rem !important;
+}
+
+.hbmsu-w-120 {
+  width: 7.5rem;
+}
+
+.hbmsu-w-3 {
+  width: 3rem;
+}
+
+.hbmsu-w-7 {
+  width: 7.5rem;
+}
+
+.hbmsu-w-8 {
+  width: 8.75rem;
+}
+.hbmsu-w-128 {
+  width: 128px;
+}
+
+.hbmsu-w-48 {
+  width: 3rem;
+}
+
+.hbmsu-w-156 {
+  width: 9.75rem;
+}
+
+.hbmsu-w-160 {
+  width: 10rem !important;
+}
+
+.hbmsu-w-180 {
+  width: 11.25rem;
+}
+.hbmsu-w-228 {
+  width: 14.25rem;
+}
+
+.hbmsu-w-400 {
+  width: 25rem;
+}
+
+.hbmsu-w-330 {
+  width: 20.625rem;
+}
+
+.hbmsu-w-340 {
+  width: 21.25rem;
+}
+
+.hbmsu-w-320 {
+  width: 20rem;
+}
+
+.hbmsu-w-448 {
+  width: 28rem;
+}
+.hbmsu-w-31 {
+  width: 31%;
+}
+
+.hbmsu-w-760 {
+  width: 47.5rem;
+}
+
+.hbmsu-zIndex-0 {
+  z-index: 0;
+}
+
+.hbmsu-zIndex-1 {
+  z-index: 1;
+}
+.hbmsu-zIndex-zero {
+  z-index: -1;
+}
+
+.hbmsu-zIndex-5 {
+  z-index: 5 !important;
+}
+
+.hbmsu-zIndex-10 {
+  z-index: 10;
+}
+.hbmsu-zIndex-20 {
+  z-index: 20;
+}
+
+.hbmsu-opacity-75 {
+  opacity: 0.75;
+}
+
+.hbmsu-br-4 {
+  border-radius: 4px;
+}
+
+.hbmsu-border-primary {
+  border: 1px solid #1778fb;
+}
+
+.hbmsu-gap-40 {
+  gap: 2.5rem;
+}
+
+.hbmsu-letter-spacing-xs {
+  letter-spacing: 0.6px;
+}
+
+.hbmsu-line-spacing-72 {
+  line-height: 4.5rem;
+}
+.hbmsu-line-spacing-40 {
+  line-height: 2.5rem;
+}
+
+.hbmsu-line-spacing-30 {
+  line-height: 1.875rem;
+}
+.hbmsu-line-spacing-24 {
+  line-height: 1.5rem;
+}
+
+.hbmsu-font-primary {
+  color: #4e4e4e;
+}
+
+.hbmsu-font-primary-blue {
+  color: #1778fb;
+}
+
+.hbmsu-font-primary-transparent {
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.hbmsu-font-primary-transparent-75 {
+  color: rgba(0, 0, 0, 0.75);
+}
+
+.hbmsu-font-white-transparent {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.hbmsu-font-dark-gray {
+  color: #777;
+}
+
+.hbmsu-font-orange {
+  color: #ff5932;
+}
+
+.hbmsu-font-light-gray {
+  color: #f0f3f5;
+}
+
+.hbmsu-font-light-green {
+  color: #14c6a4;
+}
+
+.hbmsu-font-dark-blue {
+  color: #0046a4 !important;
+}
+
+.hbmsu-bg-slight-lighter-blue {
+  background-color: #c9dcff;
+}
+
+.hbmsu-bg-light-blue-table {
+  background-color: #d9e6ff;
+}
+
+.hbmsu-bg-primary-yellow {
+  background-color: #ffca6c;
+}
+.hbmsu-bg-primary-blue {
+  background-color: #1778fb;
+}
+
+.hbmsu-bg-primary {
+  background-color: #0046a4;
+}
+
+.hbmus-bg-secondary-update {
+  background: #0046a4;
+  background: radial-gradient(
+      100% 50% at 100% 100%,
+      #449938 0%,
+      rgba(68, 153, 56, 0.5) 50%,
+      rgba(255, 255, 255, 0) 100%
+    ),
+    radial-gradient(
+      100% 50% at 0% 100%,
+      #1b0c69 0%,
+      rgba(27, 12, 105, 0.5) 50%,
+      rgba(255, 255, 255, 0) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0) 50%,
+      rgba(27, 12, 105, 0.5) 70%,
+      #1b0c69 100%
+    );
+  background-color: #0046a4;
+
+}
+.HBMSU-small-heading {
+  display: block;
+  background: linear-gradient(90deg, #0748FF 0%, #F7422E 29.81%, #F0B900 54.81%, #0748FF 100%);
+  height: 8px;
+  width: 100%;
+}
+
+.hbmsu-bg-primary-updated {
+  background: #0046a4;
+  background: radial-gradient(
+      100% 50% at 0% 99.99%,
+      #bf2c92 0%,
+      rgba(191, 44, 146, 0.5) 50%,
+      rgba(255, 255, 255, 0) 100%
+    ),
+    radial-gradient(
+      100% 50% at 100% 99.99%,
+      #1b0c69 0%,
+      rgba(27, 12, 105, 0.5) 50%,
+      rgba(255, 255, 255, 0) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0) 49.99%,
+      rgba(14, 6, 53, 0.5) 69.99%,
+      #1b0c69 100%
+    );
+  background-color: #0046a4;
+}
+
+.hbmsu-bg-primary-footer {
+  background: #0052a5; /* Fallback color */
+  background: radial-gradient(
+      100% 50% at 100% 100%,
+      #bf2c92 0%,
+      rgba(191, 44, 146, 0.5) 50%,
+      rgba(255, 255, 255, 0) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0) 49.99%,
+      rgba(14, 6, 53, 0.5) 69.99%,
+      #1b0c69 100%
+    );
+  background-color: #0052a5; /* Force blue background */
+}
+
+.hbmsu-bg-secondary {
+  background-color: #14c6a4;
+}
+
+.hbmsu-bg-tertary {
+  background-color: #ff5932;
+}
+
+.hbmsu-bg-gray {
+  background-color: #f0f3f5;
+}
+
+.hbmsu-bg-light-blue {
+  background-color: #f3fcfb;
+}
+
+.hbmsu-bg-lighter-blue {
+  background-color: #f3f8ff;
+}
+
+.hbmsu-bg-light-gray {
+  background-color: #e5e5e5;
+}
+
+.hbmsu-linear-gradient-primary {
+  background: linear-gradient(24deg, #f3f8ff 0.01%, #fff 100.01%);
+}
+
+.hbmsu-linear-gradient-secondary {
+  background: linear-gradient(24deg, #f3fcfb 0.01%, #fff 100.01%);
+}
+
+.hbmsu-linear-gradient-tertary {
+  background: linear-gradient(24deg, #fff7f5 0.01%, #fff 100.01%);
+}
+
+.hbmsu-linear-gradient-overlay-secondary {
+ /* deleted */
+}
+
+.hbmsu-linear-gradient-new {
+  background: radial-gradient(
+      100% 50% at 0% 99.99%,
+      #bf2c92 0%,
+      rgba(191, 44, 146, 0.5) 50%,
+      rgba(255, 255, 255, 0) 80%
+    ),
+    radial-gradient(
+      100% 50% at 100% 99.99%,
+      #1b0c69 0%,
+      rgba(27, 12, 105, 0.5) 50%,
+      rgba(255, 255, 255, 0) 80%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0) 49.99%,
+      rgba(14, 6, 53, 0.5) 69.99%,
+      #1b0c69 100%
+    );
+}
+
+
+.hbmsu-linear-gradient-light {
+  background: linear-gradient(
+      208deg,
+      rgba(255, 255, 255, 0.5) 0%,
+      rgba(240, 243, 245, 0.5) 100%
+    ),
+    #fff;
+}
+
+.hbmsu-linear-gradient-primary-79 {
+  background: linear-gradient(79deg, #fff 0%, #f3f8ff 100%);
+}
+
+.hbmsu-linear-gradient-primary-prof {
+  background: linear-gradient(
+      208deg,
+      rgba(255, 255, 255, 0.1) 0%,
+      rgba(23, 120, 251, 0.1) 100%
+    ),
+    #fff;
+}
+
+.hbmsu-linear-gradient-primary-radial {
+  background: radial-gradient(
+      224.34% 50% at 100% 0%,
+      rgba(23, 120, 251, 0.1) 0%,
+      rgba(20, 198, 164, 0.1) 51.5%,
+      rgba(255, 255, 255, 0.1) 100%
+    ),
+    #fff;
+}
+
+.hbmsu-linear-gradient-secondary-radial {
+  background: linear-gradient(90deg, #0046a4 0%, #05a6ce 100%);
+}
+
+.hbmsu-linear-gradient-secondary-prof {
+  background: linear-gradient(
+      208deg,
+      rgba(255, 255, 255, 0.5) 0%,
+      rgba(240, 243, 245, 0.5) 100%
+    ),
+    #fff;
+}
+
+.hbmsu-linear-gradient-light-blue {
+  background: linear-gradient(
+      208deg,
+      rgba(255, 255, 255, 0.1) 0%,
+      rgba(23, 120, 251, 0.1) 100%
+    ),
+    #fff;
+}
+
+.hbmsu-course-icon-hover {
+  transition: 0.5s ease-in-out;
+}
+
+.hbmsu-course-icon-hover-white-effect:hover span {
+  color: #fff !important;
+}
+
+.hbmsu-course-icon-hover-white-effect:hover i {
+  color: #fff !important;
+}
+
+.hbmsu-course-icon-hover-white-effect:hover img {
+  filter: brightness(0) invert(1);
+}
+
+.hbmsu-course-icon-hover:hover svg path {
+  fill: #fff;
+}
+.hbmsu-course-icon-hover-gray:hover svg path {
+  fill: #0046a4;
+}
+
+.hbmsu-course-icon-hover-primary:hover {
+  background-color: #0046a4 !important;
+}
+
+.hbmsu-course-icon-hover-secondary:hover {
+  background-color: #14c6a4 !important;
+}
+
+.hbmsu-course-icon-hover-tertary:hover {
+  background-color: #ff5932 !important;
+}
+.hbmsu-course-icon-hover-gray:hover {
+  background-color: #f0f3f5 !important;
+}
+
+.hbmsu-course-icon-hover-light-blue:hover {
+  background-color: #f3fcfb !important;
+}
+
+.hbmsu-partner-menu-option-active {
+  background: #4e4e4e;
+  color: white !important;
+}
+
+.hbmsu-divider {
+  width: 100%;
+  height: 1px;
+  background: #b3b7bd;
+}
+
+.hbmsu-partner-menu-option:hover {
+  transition: all 0.5s ease-in-out;
+  background: #4e4e4e;
+  color: #fff !important;
+}
+
+.carousel-control-next,
+.carousel-control-prev {
+  width: 6% !important;
+}
+
+.min-width-max-content {
+  min-width: -moz-max-content;
+  min-width: -webkit-max-content;
+  min-width: max-content;
+} 
+@media (max-width: 798px) {
+  .hbmsu-mb-40 {
+    margin-bottom: 1rem;
+  }
+  .hbmsu-w-400,
+  .hbmsu-w-760,
+  .hbmsu-w-448,
+  .hbmsu-w-330,
+  .hbmsu-w-180,
+  .hbmsu-w-228 {
+    width: 100%;
+  }
+  .hbmsu-h-185 {
+    height: 5.6rem;
+  }
+
+  .hbmsu--program-detail-items {
+    height: 80px;
+  }
+  .hbmsu-h-13 {
+    height: 18.75rem;
+  }
+  .hbmsu-ml-59 {
+    margin-left: 0rem;
+  }
+  .hbmsu-fs-64,
+  .hbmsu-fs-48 {
+    font-size: 32px;
+  }
+  .hbmsu-p-40,
+  .hbmsu-px-40 {
+    padding: 1.5rem;
+  }
+  .hbmsu-px-20 {
+    padding: 0px 20px;;
+  }
+  .hbmsu-mb-40-mobile {
+    margin-bottom: 40px !important;
+  }
+  .hbmsu-mt-40-mobile {
+    margin-top: 40px !important;
+  }
+}
